@@ -1,0 +1,13 @@
+{
+  "name": "integration",
+  "version": "1.0.0",
+  "description": "前后端一体化-调用第三方接口",
+  "main": "index.js",
+  "author": "Deceiver",
+  "license": "MIT",
+  "private": true,
+  "workspaces": [
+    "back",
+    "front"
+  ]
+}

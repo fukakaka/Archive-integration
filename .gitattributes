@@ -1,0 +1,20 @@
+# 自动处理所有文本文件
+* text=auto
+
+# 显式声明关键文件类型（避免误判）
+*.js text eol=lf
+*.ts text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.html text eol=lf
+*.css text eol=lf
+*.yml text eol=lf
+*.yaml text eol=lf
+*.sh text eol=lf
+
+# 二进制文件（确保不被转换）
+*.png binary
+*.jpg binary
+*.gif binary
+*.ico binary
+*.pdf binary

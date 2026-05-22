@@ -1,0 +1,12 @@
+{
+  "name": "back",
+  "version": "1.0.0",
+  "description": "前后端一体化-后端",
+  "main": "index.js",
+  "author": "Deceiver",
+  "license": "MIT",
+  "private": true,
+  "scripts": {
+    "serve": "node index.js"
+  }
+}
